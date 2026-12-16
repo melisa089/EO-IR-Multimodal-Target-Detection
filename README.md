@@ -14,18 +14,11 @@ Bu çalışma; insansız hava aracı (İHA) platformlarından elde edilen eşzam
 
 ## 🎬 LLM Raporlama Ekran Akışı (Sekans 001)
 
-Aşağıdaki ekran kaydı; çok kipli (RGB+IR) tespit ve takip çıktılarından oluşturulan telemetrinin LLM ile Türkçe durum raporuna dönüştürülme panel akışını göstermektedir.
+Aşağıdaki video; RGB+IR çoklu-modalite hedef tespiti ve takip çıktılarının Büyük Dil Modeli (LLM) kullanılarak Türkçe durum raporuna (SITREP) dönüştürülmesini göstermektedir.
 
-<p align="center">
-  <video src="LLM_Reapotring/results/vtuav_tracking_llm/001/001_panel_llm.mp4" controls width="90%">
-    Tarayıcınız video etiketini desteklemiyor. Videoyu doğrudan
-    <a href="LLM_Reapotring/results/vtuav_tracking_llm/001/001_panel_llm.mp4">buradan</a> açabilirsiniz.
-  </video>
-</p>
+https://github.com/user-attachments/assets/c1fefca8-500a-46f0-8135-9b709b7f55a3
 
-> **Not:** İsteğe bağlı olarak takip görünümü (`001_fusion_rgb_tracking.mp4`) ve ilgili rapor/log dosyalarına `LLM_Reapotring/results/vtuav_tracking_llm/001/` dizininden erişebilirsiniz.
-
----
+> **Not:** İlgili takip çıktıları, raporlar ve log dosyaları `LLM_Reapotring/results/vtuav_tracking_llm/001/` dizininde bulunmaktadır.
 
 ## 🎯 Sistem Mimarisi ve Uçtan Uca İş Akışı
 
