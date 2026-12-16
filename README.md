@@ -12,13 +12,23 @@ Bu çalışma; insansız hava aracı (İHA) platformlarından elde edilen eşzam
 
 ---
 
-## 🎬 LLM Raporlama Ekran Akışı (Sekans 001)
+## 🎬 LLM Tabanlı Otomatik Raporlama ve Canlı Takip Paneli
 
-Aşağıdaki video; RGB+IR çoklu-modalite hedef tespiti ve takip çıktılarının Büyük Dil Modeli (LLM) kullanılarak Türkçe durum raporuna (SITREP) dönüştürülmesini göstermektedir.
+Geliştirilen sistem, RGB+IR çoklu-modalite hedef tespiti ve takip çıktılarından elde edilen telemetriyi Gemini tabanlı Büyük Dil Modeli (LLM) aracılığıyla Türkçe durum raporlarına dönüştürmektedir.
 
-https://github.com/user-attachments/assets/c1fefca8-500a-46f0-8135-9b709b7f55a3
+Aşağıdaki ekran görüntüsü, gerçek zamanlı hedef takibi, araç durumlarının sınıflandırılması ve LLM tarafından oluşturulan doğal dil raporlarının bütünleşik arayüzünü göstermektedir.
 
-> **Not:** İlgili takip çıktıları, raporlar ve log dosyaları `LLM_Reapotring/results/vtuav_tracking_llm/001/` dizininde bulunmaktadır.
+<p align="center">
+  <img src="LLM_Reapotring/Ekran görüntüsü 2026-12-16 204127.png" width="100%" alt="EO/IR LLM Tabanlı Canlı Takip ve Otomatik Raporlama Paneli">
+</p>
+
+**Panel Özellikleri:**
+- Gerçek zamanlı araç tespiti ve çoklu nesne takibi.
+- Araçların hareket ve park durumlarının belirlenmesi.
+- Takip edilen hedeflerin kimlik (ID) bazlı izlenmesi.
+- Gemini LLM ile otomatik Türkçe trafik durumu raporlama.
+- Olay akışı, hedef kaybı ve yeni hedef takibinin raporlanması.
+- Anlık ve toplam araç sayılarının görüntülenmesi.
 
 ## 🎯 Sistem Mimarisi ve Uçtan Uca İş Akışı
 
