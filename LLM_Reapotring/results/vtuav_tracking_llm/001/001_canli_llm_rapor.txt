@@ -1,0 +1,56 @@
+=== 001 Canlı LLM Olay Yorumları ===
+Boş Yanıt: 0 | API Hata: 0
+
+[Kare 1-55 | gemini-3.5-flash-lite | finish=FinishReason.STOP]
+1-55 kare aralığında 6 yeni araç takibe alındı. Bu araçlardan 3'ü hareket halinde, 3'ü ise park halindedir.
+  - k8: ID:1 otomobil takibe alındı (HAREKET)
+  - k8: ID:1 otomobil Güneydoğu yönünde hareket halinde
+  - k13: ID:2 otomobil takibe alındı (HAREKET)
+  - k13: ID:2 otomobil Kuzeybatı yönünde hareket halinde
+  - k13: ID:3 otomobil takibe alındı (HAREKET)
+  - k13: ID:3 otomobil Güneydoğu yönünde hareket halinde
+  - k24: ID:4 otomobil takibe alındı (PARK)
+  - k24: ID:5 otomobil takibe alındı (PARK)
+  - k24: ID:6 otomobil takibe alındı (PARK)
+
+[Kare 56-79 | gemini-3.5-flash-lite | finish=FinishReason.STOP]
+56-79 kare aralığında 2 araç gözden kayboldu. Güneydoğu yönünde hareket halindeki 2 otomobil sırasıyla 57 ve 79 numaralı karelerde gözden kayboldu.
+  - k57: ID:1 otomobil gözden kayboldu (son görüldü: kare 33, kayıp onaylandı: kare 57)
+  - k79: ID:3 otomobil gözden kayboldu (son görüldü: kare 55, kayıp onaylandı: kare 79)
+
+[Kare 80-132 | gemini-3.5-flash-lite | finish=FinishReason.STOP]
+80-132 kare aralığında 1 yeni araç takibe alındı ve Kuzeybatı yönündeki 1 araç gözden kayboldu. Güneydoğu istikametindeki hareketlilik devam ediyor.
+  - k120: ID:2 otomobil gözden kayboldu (son görüldü: kare 96, kayıp onaylandı: kare 120)
+  - k132: ID:7 otomobil takibe alındı (HAREKET)
+  - k132: ID:7 otomobil Güneydoğu yönünde hareket halinde
+
+[Kare 133-187 | gemini-3.5-flash-lite | finish=FinishReason.STOP]
+133-187 kare aralığında 1 yeni araç takibe alındı. Güneydoğu yönünde hareket eden bir otomobil sisteme dahil oldu.
+  - k175: ID:8 otomobil takibe alındı (HAREKET)
+  - k175: ID:8 otomobil Güneydoğu yönünde hareket halinde
+
+[Kare 188-204 | gemini-3.5-flash-lite | finish=FinishReason.STOP]
+188-204 kare aralığında 1 araç Güneydoğu yönünde hareket halindeyken gözden kayboldu. 204 numaralı karede ise yeni bir araç takibe alındı.
+  - k188: ID:7 otomobil gözden kayboldu (son görüldü: kare 164, kayıp onaylandı: kare 188)
+  - k204: ID:9 otomobil takibe alındı (HAREKET)
+  - k204: ID:9 otomobil Güneydoğu yönünde hareket halinde
+
+[Kare 205-227 | gemini-3.5-flash-lite | finish=FinishReason.STOP]
+Kare 205-227 aralığında 1 yeni araç takibe alındı ve 1 araç gözden kayboldu. Güneydoğu yönünde hareket eden bir otomobil takibe alınırken, diğer bir araç aynı yönde ilerlerken gözden kayboldu.
+  - k226: ID:8 otomobil gözden kayboldu (son görüldü: kare 202, kayıp onaylandı: kare 226)
+  - k227: ID:10 otomobil takibe alındı (HAREKET)
+  - k227: ID:10 otomobil Güneydoğu yönünde hareket halinde
+
+[Kare 228-267 | gemini-3.5-flash-lite | finish=FinishReason.STOP]
+228-267 kare aralığında 1 yeni araç takibe alındı ve 1 araç gözden kayboldu. Kare 252'de Kuzeybatı yönünde hareket eden yeni bir otomobil takibe alınırken, kare 267'de 1 araç gözden kayboldu.
+  - k252: ID:11 otomobil takibe alındı (HAREKET)
+  - k252: ID:11 otomobil Kuzeybatı yönünde hareket halinde
+  - k267: ID:9 otomobil gözden kayboldu (son görüldü: kare 243, kayıp onaylandı: kare 267)
+
+=== GENEL VIDEO SONU YORUMU ===
+[gemini-3.5-flash-lite | finish=FinishReason.STOP]
+Video süresi 12.4 saniyedir; 280 kare işlenmiştir. Toplam 11 benzersiz araç tespit edilmiştir: 11 otomobil. Video boyunca 8 hareketli iz kaydedilmiştir. En yoğun hareketli bölge Merkez-Orta olarak belirlenmiştir. Zirve anlık araç sayısı 6 ile kare 24'de görülmüştür.
+
+Video boyunca görülen araçların yön dağılımı: 6 Güneydoğu, 2 Kuzeybatı, 3 Park Halinde şeklindedir. Video sonunda 2 araç hareket halinde, 3 araç park halinde ve 6 araç gözden kaybolmuş durumdadır.
+
+Yön bilgileri görüntü üstünün kuzey olduğu varsayımıyla hesaplanmıştır. (Ortalama güven < 0.3 veya kare sayısı < 10 olan izler toplamdan çıkarıldı.)

@@ -1,0 +1,39 @@
+﻿track_id,first_frame,last_frame,hits,mean_conf,final_class,final_state,direction,park_location_dir,park_orientation
+1,1,40,40,0.723,car,HAREKET,Batı,-,-
+2,1,48,48,0.797,car,HAREKET,Doğu,-,-
+3,1,26,26,0.707,car,HAREKET,Doğu,-,-
+4,1,66,66,0.702,car,HAREKET,Doğu,-,-
+5,14,90,77,0.798,car,HAREKET,Doğu,-,-
+6,1,550,550,0.832,car,PARK,Park Halinde,Batı,Kuzey-Güney eksenli
+7,1,550,550,0.714,car,PARK,Park Halinde,Batı,Kuzey-Güney eksenli
+8,1,550,549,0.472,car,PARK,Park Halinde,Batı,Kuzey-Güney eksenli
+9,1,550,550,0.543,car,PARK,Park Halinde,Kuzeybatı,diyagonal / dengeli
+10,130,184,53,0.612,car,HAREKET,Doğu,-,-
+11,148,191,44,0.691,car,HAREKET,Batı,-,-
+12,154,222,69,0.716,car,HAREKET,Doğu,-,-
+13,170,210,40,0.495,car,HAREKET,Batı,-,-
+14,160,241,69,0.659,car,HAREKET,Doğu,-,-
+15,192,248,57,0.798,car,HAREKET,Batı,-,-
+16,200,233,26,0.791,car,HAREKET,Batı,-,-
+17,200,267,55,0.689,car,HAREKET,Doğu,-,-
+18,223,285,63,0.75,car,HAREKET,Doğu,-,-
+19,224,279,56,0.782,car,HAREKET,Batı,-,-
+20,238,294,57,0.725,car,HAREKET,Batı,-,-
+21,239,254,16,0.601,car,HAREKET,Doğu,-,-
+22,244,290,47,0.727,car,HAREKET,Doğu,-,-
+23,264,302,38,0.661,car,HAREKET,Doğu,-,-
+24,273,319,46,0.724,car,HAREKET,Batı,-,-
+25,276,328,53,0.743,car,HAREKET,Doğu,-,-
+26,277,333,57,0.785,car,HAREKET,Batı,-,-
+27,280,341,62,0.707,car,HAREKET,Doğu,-,-
+28,303,353,51,0.677,car,HAREKET,Batı,-,-
+29,328,384,57,0.774,car,HAREKET,Batı,-,-
+30,299,406,90,0.577,car,HAREKET,Doğu,-,-
+31,370,425,56,0.753,car,HAREKET,Doğu,-,-
+32,421,504,80,0.628,car,HAREKET,Doğu,-,-
+33,437,499,63,0.73,car,HAREKET,Batı,-,-
+34,446,528,72,0.693,car,HAREKET,Doğu,-,-
+35,483,550,64,0.729,car,HAREKET,Doğu,-,-
+36,489,550,62,0.785,bus,HAREKET,Batı,-,-
+37,521,550,30,0.754,car,HAREKET,Batı,-,-
+38,529,550,22,0.803,car,HAREKET,Doğu,-,-

@@ -1,0 +1,33 @@
+
+==================== TOPLU DEĞERLENDİRME ÖZETİ ====================
+İşlenen Sekans Sayısı : 189
+Toplam Kare Sayısı    : 2291
+Toplam Süre           : 18.2 dakika (1091.9 sn)
+-------------------------------------------------------------------
+5-SINIF PERFORMANS (MİKRO - TÜM KARELER TOPLAMI):
+  TP: 28602 | FP: 6606 | FN: 3533
+  Precision           : 0.8124 (%81.24)
+  Recall              : 0.8901 (%89.01)
+  F1-Skoru (Mikro)    : 0.8494 (%84.94)
+  F1-Skoru (Makro)    : 0.8248 (%82.48)
+-------------------------------------------------------------------
+ARAÇ TESPİT / LOKALİZASYON PERFORMANSI (MİKRO):
+  Precision           : 0.8408 (%84.08)
+  Recall              : 0.9212 (%92.12)
+  Lokalizasyon F1     : 0.8792 (%87.92)
+  Lokalizasyon (Makro): 0.8696 (%86.96)
+
+---- TOPLAM SINIF KARIŞIKLIK TABLOSU (satır=GERÇEK, sütun=TAHMİN) ----
+                         car     truck       bus       van freight c  kacirilan
+car                    27377        25         7        36       192       2166
+truck                    115       334         8         0       230        147
+bus                       23        14       458        17        31        138
+van                        0         0         0         0         0          0
+freight car              212        70        14         7       433         81
+arkaplan(FP)            5338        78        56         8       125
+GERÇEK sınıf dağılımı : {'car': 29803, 'truck': 834, 'bus': 681, 'van': 0, 'freight car': 817}
+TAHMİN sınıf dağılımı : {'car': 33065, 'truck': 521, 'bus': 543, 'van': 68, 'freight car': 1011}
+
+Detaylı CSV Raporu    : C:\Users\melis\Desktop\DilModeliyleRaporlama\results\batch_evaluation\tum_sekanslar_raporu.csv
+Özet TXT Raporu       : C:\Users\melis\Desktop\DilModeliyleRaporlama\results\batch_evaluation\genel_ozet_raporu.txt
+===================================================================

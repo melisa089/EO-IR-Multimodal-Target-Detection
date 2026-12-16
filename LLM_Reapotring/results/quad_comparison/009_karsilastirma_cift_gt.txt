@@ -1,0 +1,29 @@
+
+==================== 4 EKRANLI ÇİFT-GT KARŞILAŞTIRMA ÖZETİ ====================
+Sekans Adı               : 009 (63 kare) | Süre: 52.2 sn
+Kenar Değerlendirme Payı : 20 px | IoU Eşiği: 0.5
+RGB Kaynağı              : Ayrı RGB Modeli
+IR Kaynağı               : Ayrı IR Modeli
+===============================================================================
+DEĞERLENDİRME REFERANSI  : labels_rgb
+GT Kutu Sayısı (Sınıf)   : {'car': 731, 'truck': 29, 'bus': 0, 'van': 0, 'freight car': 38}
+-------------------------------------------------------------------------------
+Modalite   |    TP    FP    FN |    Prec     Rec      F1 |  Lok.F1 |  Kutu(T/GT)
+-------------------------------------------------------------------------------
+RGB        |   646    90    95 |  0.8777  0.8718  0.8747 |  0.9289 |   801/798  
+IR         |   664   179    77 |  0.7877  0.8961  0.8384 |  0.9053 |   926/798  
+FUSION     |   644   179    97 |  0.7825  0.8691  0.8235 |  0.9156 |   912/798  
+===============================================================================
+DEĞERLENDİRME REFERANSI  : labels_ir
+GT Kutu Sayısı (Sınıf)   : {'car': 737, 'truck': 78, 'bus': 0, 'van': 0, 'freight car': 39}
+-------------------------------------------------------------------------------
+Modalite   |    TP    FP    FN |    Prec     Rec      F1 |  Lok.F1 |  Kutu(T/GT)
+-------------------------------------------------------------------------------
+RGB        |   633   103   160 |  0.8601  0.7982  0.8280 |  0.8869 |   801/854  
+IR         |   700   143    93 |  0.8304  0.8827  0.8557 |  0.9523 |   926/854  
+FUSION     |   677   146   116 |  0.8226  0.8537  0.8379 |  0.9567 |   912/854  
+===============================================================================
+CSV Raporu       : C:\Users\melis\Desktop\DilModeliyleRaporlama\results\quad_comparison\009_karsilastirma_cift_gt.csv
+TXT Özet         : C:\Users\melis\Desktop\DilModeliyleRaporlama\results\quad_comparison\009_karsilastirma_cift_gt.txt
+4 Ekranlı Video  : C:\Users\melis\Desktop\DilModeliyleRaporlama\results\quad_comparison\009_4ekran.mp4
+===============================================================================

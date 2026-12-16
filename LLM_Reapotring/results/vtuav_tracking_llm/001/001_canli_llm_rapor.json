@@ -1,0 +1,445 @@
+{
+  "sekans": "001",
+  "kaynak_video": "C:\\Users\\melis\\Desktop\\DilModeliyleRaporlama\\results\\vtuav_tracking_llm\\001_fusion_rgb_tracking.mp4",
+  "kaynak_log_csv": "C:\\Users\\melis\\Desktop\\DilModeliyleRaporlama\\results\\vtuav_tracking_llm\\001_tracking_log.csv",
+  "video_kare_sayisi": 280,
+  "log_maksimum_kare": 280,
+  "islenen_kare_sayisi": 280,
+  "llm_istatistikleri": {
+    "bos_yanit_sayisi": 0,
+    "api_hata_sayisi": 0
+  },
+  "kesin_ozet": {
+    "kesin_cumleler": [
+      "Video süresi 12.4 saniyedir; 280 kare işlenmiştir.",
+      "Toplam 11 benzersiz araç tespit edilmiştir: 11 otomobil.",
+      "Video boyunca 8 hareketli iz kaydedilmiştir.",
+      "Video boyunca görülen araçların yön dağılımı: 6 Güneydoğu, 2 Kuzeybatı, 3 Park Halinde.",
+      "En yoğun hareketli bölge Merkez-Orta olarak belirlenmiştir.",
+      "Zirve anlık araç sayısı 6 ile kare 24'de görülmüştür.",
+      "Video sonunda 2 araç hareket halinde, 3 araç park halinde ve 6 araç gözden kaybolmuş durumdadır."
+    ],
+    "video_suresi_saniye": 12.4,
+    "panel_video_suresi_saniye": 12.4,
+    "kaynak_fps": 22.5,
+    "toplam_benzersiz_arac": 11,
+    "video_sonu_hareket": 2,
+    "video_sonu_park": 3,
+    "video_sonu_gozden_kayip": 6,
+    "hareketli_iz_sayisi": 8,
+    "sinif_dagilimi": {
+      "otomobil": 11
+    },
+    "yon_dagilimi": {
+      "Güneydoğu": 6,
+      "Kuzeybatı": 2,
+      "Park Halinde": 3
+    },
+    "arac_yonleri": {
+      "1": "Güneydoğu",
+      "2": "Kuzeybatı",
+      "3": "Güneydoğu",
+      "4": "Park Halinde",
+      "5": "Park Halinde",
+      "6": "Park Halinde",
+      "7": "Güneydoğu",
+      "8": "Güneydoğu",
+      "9": "Güneydoğu",
+      "10": "Güneydoğu",
+      "11": "Kuzeybatı"
+    },
+    "dusuk_guven_iz": [
+      {
+        "track_id": 12,
+        "kare_sayisi": 7,
+        "ort_guven": 0.845
+      }
+    ],
+    "dusuk_guven_karari": "Ortalama güven < 0.3 veya kare sayısı < 10 olan izler toplamdan çıkarıldı.",
+    "en_yogun_bolge": "Merkez-Orta",
+    "bolge_tespit_dagilimi": {
+      "Merkez-Orta": 358,
+      "Doğu (Sağ-Orta)": 596,
+      "Güneydoğu (Sağ-Alt)": 56,
+      "Kuzey (Üst-Orta)": 80,
+      "Kuzeybatı (Sol-Üst)": 8
+    },
+    "hareketli_bolge_dagilimi": {
+      "Merkez-Orta": 152,
+      "Doğu (Sağ-Orta)": 40,
+      "Güneydoğu (Sağ-Alt)": 56,
+      "Kuzey (Üst-Orta)": 71,
+      "Kuzeybatı (Sol-Üst)": 8
+    },
+    "zirve_anlik_arac": {
+      "kare": 24,
+      "adet": 6
+    },
+    "sensor_durumu": "Gündüz / Aydınlık (EO ve IR füzyon akışı, ort. parlaklık 110.6)",
+    "ozet_kayit_sayisi": 12
+  },
+  "pencere_raporlari": [
+    {
+      "start_frame": 1,
+      "end_frame": 55,
+      "active_count": 5,
+      "sayimlar": {
+        "bilinen_arac": 6,
+        "hareket": 3,
+        "park": 3,
+        "gozden_kayip": 0
+      },
+      "events": [
+        {
+          "frame": 8,
+          "track_id": 1,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "entered",
+          "text": "ID:1 otomobil takibe alındı (HAREKET)"
+        },
+        {
+          "frame": 8,
+          "track_id": 1,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "moving",
+          "text": "ID:1 otomobil Güneydoğu yönünde hareket halinde"
+        },
+        {
+          "frame": 13,
+          "track_id": 2,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Kuzeybatı",
+          "type": "entered",
+          "text": "ID:2 otomobil takibe alındı (HAREKET)"
+        },
+        {
+          "frame": 13,
+          "track_id": 2,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Kuzeybatı",
+          "type": "moving",
+          "text": "ID:2 otomobil Kuzeybatı yönünde hareket halinde"
+        },
+        {
+          "frame": 13,
+          "track_id": 3,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "entered",
+          "text": "ID:3 otomobil takibe alındı (HAREKET)"
+        },
+        {
+          "frame": 13,
+          "track_id": 3,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "moving",
+          "text": "ID:3 otomobil Güneydoğu yönünde hareket halinde"
+        },
+        {
+          "frame": 24,
+          "track_id": 4,
+          "class": "otomobil",
+          "state": "PARK",
+          "direction": "Park Halinde",
+          "type": "entered",
+          "text": "ID:4 otomobil takibe alındı (PARK)"
+        },
+        {
+          "frame": 24,
+          "track_id": 5,
+          "class": "otomobil",
+          "state": "PARK",
+          "direction": "Park Halinde",
+          "type": "entered",
+          "text": "ID:5 otomobil takibe alındı (PARK)"
+        },
+        {
+          "frame": 24,
+          "track_id": 6,
+          "class": "otomobil",
+          "state": "PARK",
+          "direction": "Park Halinde",
+          "type": "entered",
+          "text": "ID:6 otomobil takibe alındı (PARK)"
+        }
+      ],
+      "llm_interpretation": "1-55 kare aralığında 6 yeni araç takibe alındı. Bu araçlardan 3'ü hareket halinde, 3'ü ise park halindedir.",
+      "model": "gemini-3.5-flash-lite",
+      "latency_sec": 1.431,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "start_frame": 56,
+      "end_frame": 79,
+      "active_count": 4,
+      "sayimlar": {
+        "bilinen_arac": 6,
+        "hareket": 1,
+        "park": 3,
+        "gozden_kayip": 2
+      },
+      "events": [
+        {
+          "frame": 57,
+          "track_id": 1,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "disappeared",
+          "son_goruldu_kare": 33,
+          "kayip_onay_kare": 57,
+          "text": "ID:1 otomobil gözden kayboldu (son görüldü: kare 33, kayıp onaylandı: kare 57)"
+        },
+        {
+          "frame": 79,
+          "track_id": 3,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "disappeared",
+          "son_goruldu_kare": 55,
+          "kayip_onay_kare": 79,
+          "text": "ID:3 otomobil gözden kayboldu (son görüldü: kare 55, kayıp onaylandı: kare 79)"
+        }
+      ],
+      "llm_interpretation": "56-79 kare aralığında 2 araç gözden kayboldu. Güneydoğu yönünde hareket halindeki 2 otomobil sırasıyla 57 ve 79 numaralı karelerde gözden kayboldu.",
+      "model": "gemini-3.5-flash-lite",
+      "latency_sec": 0.723,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "start_frame": 80,
+      "end_frame": 132,
+      "active_count": 4,
+      "sayimlar": {
+        "bilinen_arac": 7,
+        "hareket": 1,
+        "park": 3,
+        "gozden_kayip": 3
+      },
+      "events": [
+        {
+          "frame": 120,
+          "track_id": 2,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Kuzeybatı",
+          "type": "disappeared",
+          "son_goruldu_kare": 96,
+          "kayip_onay_kare": 120,
+          "text": "ID:2 otomobil gözden kayboldu (son görüldü: kare 96, kayıp onaylandı: kare 120)"
+        },
+        {
+          "frame": 132,
+          "track_id": 7,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "entered",
+          "text": "ID:7 otomobil takibe alındı (HAREKET)"
+        },
+        {
+          "frame": 132,
+          "track_id": 7,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "moving",
+          "text": "ID:7 otomobil Güneydoğu yönünde hareket halinde"
+        }
+      ],
+      "llm_interpretation": "80-132 kare aralığında 1 yeni araç takibe alındı ve Kuzeybatı yönündeki 1 araç gözden kayboldu. Güneydoğu istikametindeki hareketlilik devam ediyor.",
+      "model": "gemini-3.5-flash-lite",
+      "latency_sec": 0.734,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "start_frame": 133,
+      "end_frame": 187,
+      "active_count": 4,
+      "sayimlar": {
+        "bilinen_arac": 8,
+        "hareket": 2,
+        "park": 3,
+        "gozden_kayip": 3
+      },
+      "events": [
+        {
+          "frame": 175,
+          "track_id": 8,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "entered",
+          "text": "ID:8 otomobil takibe alındı (HAREKET)"
+        },
+        {
+          "frame": 175,
+          "track_id": 8,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "moving",
+          "text": "ID:8 otomobil Güneydoğu yönünde hareket halinde"
+        }
+      ],
+      "llm_interpretation": "133-187 kare aralığında 1 yeni araç takibe alındı. Güneydoğu yönünde hareket eden bir otomobil sisteme dahil oldu.",
+      "model": "gemini-3.5-flash-lite",
+      "latency_sec": 0.599,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "start_frame": 188,
+      "end_frame": 204,
+      "active_count": 4,
+      "sayimlar": {
+        "bilinen_arac": 9,
+        "hareket": 2,
+        "park": 3,
+        "gozden_kayip": 4
+      },
+      "events": [
+        {
+          "frame": 188,
+          "track_id": 7,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "disappeared",
+          "son_goruldu_kare": 164,
+          "kayip_onay_kare": 188,
+          "text": "ID:7 otomobil gözden kayboldu (son görüldü: kare 164, kayıp onaylandı: kare 188)"
+        },
+        {
+          "frame": 204,
+          "track_id": 9,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "entered",
+          "text": "ID:9 otomobil takibe alındı (HAREKET)"
+        },
+        {
+          "frame": 204,
+          "track_id": 9,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "moving",
+          "text": "ID:9 otomobil Güneydoğu yönünde hareket halinde"
+        }
+      ],
+      "llm_interpretation": "188-204 kare aralığında 1 araç Güneydoğu yönünde hareket halindeyken gözden kayboldu. 204 numaralı karede ise yeni bir araç takibe alındı.",
+      "model": "gemini-3.5-flash-lite",
+      "latency_sec": 0.904,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "start_frame": 205,
+      "end_frame": 227,
+      "active_count": 5,
+      "sayimlar": {
+        "bilinen_arac": 10,
+        "hareket": 2,
+        "park": 3,
+        "gozden_kayip": 5
+      },
+      "events": [
+        {
+          "frame": 226,
+          "track_id": 8,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "disappeared",
+          "son_goruldu_kare": 202,
+          "kayip_onay_kare": 226,
+          "text": "ID:8 otomobil gözden kayboldu (son görüldü: kare 202, kayıp onaylandı: kare 226)"
+        },
+        {
+          "frame": 227,
+          "track_id": 10,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "entered",
+          "text": "ID:10 otomobil takibe alındı (HAREKET)"
+        },
+        {
+          "frame": 227,
+          "track_id": 10,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "moving",
+          "text": "ID:10 otomobil Güneydoğu yönünde hareket halinde"
+        }
+      ],
+      "llm_interpretation": "Kare 205-227 aralığında 1 yeni araç takibe alındı ve 1 araç gözden kayboldu. Güneydoğu yönünde hareket eden bir otomobil takibe alınırken, diğer bir araç aynı yönde ilerlerken gözden kayboldu.",
+      "model": "gemini-3.5-flash-lite",
+      "latency_sec": 0.874,
+      "finish_reason": "FinishReason.STOP"
+    },
+    {
+      "start_frame": 228,
+      "end_frame": 267,
+      "active_count": 5,
+      "sayimlar": {
+        "bilinen_arac": 11,
+        "hareket": 2,
+        "park": 3,
+        "gozden_kayip": 6
+      },
+      "events": [
+        {
+          "frame": 252,
+          "track_id": 11,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Kuzeybatı",
+          "type": "entered",
+          "text": "ID:11 otomobil takibe alındı (HAREKET)"
+        },
+        {
+          "frame": 252,
+          "track_id": 11,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Kuzeybatı",
+          "type": "moving",
+          "text": "ID:11 otomobil Kuzeybatı yönünde hareket halinde"
+        },
+        {
+          "frame": 267,
+          "track_id": 9,
+          "class": "otomobil",
+          "state": "HAREKET",
+          "direction": "Güneydoğu",
+          "type": "disappeared",
+          "son_goruldu_kare": 243,
+          "kayip_onay_kare": 267,
+          "text": "ID:9 otomobil gözden kayboldu (son görüldü: kare 243, kayıp onaylandı: kare 267)"
+        }
+      ],
+      "llm_interpretation": "228-267 kare aralığında 1 yeni araç takibe alındı ve 1 araç gözden kayboldu. Kare 252'de Kuzeybatı yönünde hareket eden yeni bir otomobil takibe alınırken, kare 267'de 1 araç gözden kayboldu.",
+      "model": "gemini-3.5-flash-lite",
+      "latency_sec": 0.758,
+      "finish_reason": "FinishReason.STOP"
+    }
+  ],
+  "genel_video_sonu_yorumu": {
+    "yorum": "Video süresi 12.4 saniyedir; 280 kare işlenmiştir. Toplam 11 benzersiz araç tespit edilmiştir: 11 otomobil. Video boyunca 8 hareketli iz kaydedilmiştir. En yoğun hareketli bölge Merkez-Orta olarak belirlenmiştir. Zirve anlık araç sayısı 6 ile kare 24'de görülmüştür.\n\nVideo boyunca görülen araçların yön dağılımı: 6 Güneydoğu, 2 Kuzeybatı, 3 Park Halinde şeklindedir. Video sonunda 2 araç hareket halinde, 3 araç park halinde ve 6 araç gözden kaybolmuş durumdadır.\n\nYön bilgileri görüntü üstünün kuzey olduğu varsayımıyla hesaplanmıştır. (Ortalama güven < 0.3 veya kare sayısı < 10 olan izler toplamdan çıkarıldı.)",
+    "model": "gemini-3.5-flash-lite",
+    "latency_sec": 1.516,
+    "finish_reason": "FinishReason.STOP"
+  }
+}
